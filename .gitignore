@@ -1,0 +1,42 @@
+# Bomad reverse-engineering artifacts — large binaries, decompiled output, tooling.
+# Kept locally for reference, never committed.
+bomad/*.apk
+bomad/*.apk.idsig
+bomad/debug.keystore
+bomad/decompiled/
+bomad/apk_decoded/
+bomad/splits/
+bomad/splits_signed/
+bomad/analysis/bundle.pretty.js
+bomad/analysis/firebase.txt
+bomad/analysis/flows.mitm
+bomad/analysis/*.log
+
+# Frida tooling — not the new app
+bomad/*.py
+bomad/*.js
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Node / Next.js (for future app dirs)
+node_modules/
+.next/
+out/
+dist/
+.turbo/
+.vercel/
+*.local
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
